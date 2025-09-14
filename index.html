@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversión de Temperaturas</title>
+</head>
+<body>
+  <h1>Conversión de Temperaturas</h1>
+  <div id="resultado"></div>
+
+  <script>
+    // Pedir la temperatura
+    let entrada = prompt("Ingresa la temperatura en °C:");
+    let celsius = Number(entrada);
+
+    // Validar que sea número
+    if (isNaN(celsius)) {
+      document.getElementById("resultado").innerHTML = "Error: Debes ingresar un número.";
+    } else {
+      // Conversión
+      let fahrenheit = (celsius * 9/5) + 32;
+      let kelvin = celsius + 273.15;
+
+      // Mostrar en pantalla
+      document.getElementById("resultado").innerHTML =
+        "Grados Kelvin: " + kelvin.toFixed(2) + "<br>" +
+        "Grados Fahrenheit: " + fahrenheit.toFixed(2);
+    }
+  </script>
+</body>
+</html>
